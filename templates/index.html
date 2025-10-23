@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>მთავარი გვერდი</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <h1>კეთილი იყოს თქვენი მობრძანება Flask-ის სატესტო პროექტში</h1>
+</header>
+
+<main>
+    <p>ქვემოთ მოცემულია მოქმედებები რომლის გამოყენებაც შეგიძლიათ </p>
+    <ul>
+        <li class="card"><a href="/multiply/2/3/4/5">4 ციფრის გამრავლება</a>
+            <p>მაგ: /multiply/2/3/4/5</p>
+            <p><em>(აუცილებლად უნდა იყოს 4 ცალი რიცხვი)</em></p></li>
+        <li class="card"><a href="/api/1/levan/26">ინფორმაცია JSON ფორმატში</a>
+            <p>მაგ: /api/1/levan/26</p>
+        <li class="card"><a href="/hello/ლევან">მისალმება სახელით</a></a>
+            <p>მაგ: /hello/ლევან</p></li>
+        <li class="card"><a href="/*****">არარსებული გვერდი</a>
+            <p>მაგ: /*****</p></li>
+    </ul>
+</main>
+
+<footer>
+    <p>2025 Test Flask Project — ყველა უფლება დაცულია.</p>
+</footer>
+</body>
+</html>

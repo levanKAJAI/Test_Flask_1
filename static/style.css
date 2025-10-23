@@ -1,0 +1,136 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: rgba(78, 158, 60, 0.87);
+    color: white;
+    padding: 20px;
+}
+
+main {
+    padding: 30px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.card {
+    background: white;
+    width: 400px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    padding: 20px;
+}
+
+em {
+    color: red;
+}
+
+.background-img {
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXltbHFuZm9kZ2hweG1pN2Q2MDY4czhiajhudDc4NDM5MmQ0cTVzOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YyKPbc5OOTSQE/giphy.gif");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    margin-top: 50px;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+
+/*სხვადასხვა ზომის ეკრანზე*/
+
+@media (max-width: 1024px) {
+    .card {
+        width: 70%;
+    }
+
+    .background-img {
+        height: 400px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    main {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    .card {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .background-img {
+        height: 350px;
+        background-position: center;
+    }
+
+    header, footer {
+        padding: 15px;
+    }
+
+    ul {
+        padding: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    .card {
+        width: 95%;
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    .background-img {
+        height: 250px;
+    }
+
+    header {
+        font-size: 18px;
+    }
+
+    a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    footer {
+        font-size: 13px;
+        padding: 8px;
+    }
+}

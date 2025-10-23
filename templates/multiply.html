@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>გამრავლება</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>4 რიცხვის  გამრავლების შედეგი</h1>
+</header>
+
+<main>
+  <div class="card">
+    <p>{{ a }} × {{ b }} × {{ c }} × {{ d }} = <b>{{ result }}</b></p>
+  </div>
+    <div class="card">
+        <p><em>სხვა გამოსახულების გამოსათვლელად შეცვლე:</em></p>
+        <p>URL-ში /multiply/{{ a }}/{{ b }}/{{ c }}/{{ d }}</p>
+  </div>
+
+  <div>
+    <a href="/">⬅ დაბრუნდი მთავარ გვერდზე</a>
+  </div>
+</main>
+
+
+</body>
+</html>

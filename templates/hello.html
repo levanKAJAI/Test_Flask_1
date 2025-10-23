@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>მისალმება</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <h1>გამარჯობა <em>{{ name }} </em>!!!</h1>
+</header>
+
+<main>
+    <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGE5aGVqNmxqbGtndno5d3VramVsY2thd25zdDQ5Y2NwanhnOTI0biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Cmr1OMJ2FN0B2/giphy.gif"
+         alt="Hello">
+    <p><a href="/">⬅ დაბრუნდი მთავარ გვერდზე!</a></p>
+    <div class="card">
+        <p><em>სხელის შესაცვლელად ჩასწორე სახელი</em></p>
+        <p>URL-ში /hello/{{name}} </p>
+    </div>
+</main>
+</body>
+</html>
